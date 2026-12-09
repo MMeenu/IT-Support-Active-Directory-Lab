@@ -11,6 +11,8 @@ A virtualized corporate network environment built to simulate Level 1/Level 2 IT
 | **DC01** | Domain Controller / DNS | Windows Server 2022 | `192.168.10.10` | `255.255.255.0` | `127.0.0.1` |
 | **CLIENT01** | Employee Workstation | Windows 10/11 | `192.168.10.20` | `255.255.255.0` | `192.168.10.10` |
 
+- [ ] Download the interactive Packet Tracer file: [IT_Support_Lab_Topology.pkt]
+
 ## 🛠️ Build & Configuration Steps
 - [ ] Created isolated virtual network (`CorpLabNet`)
 - [ ] Installed Windows Server & promoted `DC01` to Domain Controller (`corp.local`)
