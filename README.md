@@ -8,8 +8,8 @@ A virtualized corporate network environment built to simulate Level 1/Level 2 IT
 
 | Hostname | Role | Operating System | IP Address | Subnet Mask | DNS Server |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **DC01** | Domain Controller / DNS | Windows Server 2022 | `192.168.10.10` | `255.255.255.0` | `127.0.0.1` |
-| **CLIENT01** | Employee Workstation | Windows 10/11 | `192.168.10.20` | `255.255.255.0` | `192.168.10.10` |
+| **DC01_Windows Server 2025** | Domain Controller / DNS | Windows Server 2022 | `192.168.10.10` | `255.255.255.0` | `127.0.0.1` |
+| **CLIENT01_WIN10** | Employee Workstation | Windows 10/11 | `192.168.10.20` | `255.255.255.0` | `192.168.10.10` |
 
 - [ ] Download the interactive Packet Tracer file: [IT_Support_Lab_Topology.pkt]
   ![Lab Network Topology](screenshots/00-network-topology.png)
@@ -18,9 +18,9 @@ A virtualized corporate network environment built to simulate Level 1/Level 2 IT
 
 ## 🛠️ Build & Configuration Steps
 - [ ] Created isolated virtual network (`CorpLabNet`)
-- [ ] Installed Windows Server & promoted `DC01` to Domain Controller (`corp.local`)
+- [ ] Installed Windows Server & promoted `DC01_Windows Server 2025` to Domain Controller (`corp.local`)
 - [ ] Configured Organizational Units (OUs), security groups, and test user accounts
-- [ ] Joined `CLIENT01` to the `corp.local` domain
+- [ ] Joined `CLIENT01_WIN10` to the `corp.local` domain
 
 ## 🎫 Help Desk Scenarios Simulated
 1. **User Onboarding & OU Placement:** *(Add notes & screenshot link here)*
