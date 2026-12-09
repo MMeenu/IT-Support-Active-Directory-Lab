@@ -12,6 +12,9 @@ A virtualized corporate network environment built to simulate Level 1/Level 2 IT
 | **CLIENT01** | Employee Workstation | Windows 10/11 | `192.168.10.20` | `255.255.255.0` | `192.168.10.10` |
 
 - [ ] Download the interactive Packet Tracer file: [IT_Support_Lab_Topology.pkt]
+  ![Lab Network Topology](screenshots/00-network-topology.png)
+
+  ![DNS and Connectivity Verification](screenshots/00-dns-ping-verification.png)
 
 ## 🛠️ Build & Configuration Steps
 - [ ] Created isolated virtual network (`CorpLabNet`)
