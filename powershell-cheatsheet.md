@@ -1,44 +1,44 @@
 Active Directory & Security Monitoring PowerShell Cheat Sheet
 
 
-1. The PowerShell Discovery Rule (Verb-Noun)
+**1. The PowerShell Discovery Rule (Verb-Noun)**
 
 PowerShell commands always follow a Verb-Noun format using singular nouns (e.g., Get-ADUser, never Get-ADUsers). When in doubt, use these three built-in discovery commands:
 
-Command	Purpose	Example
-Get-Command
-	Search for commands using * wildcards	Get-Command *ADAccount*
-Get-Help
-	View real usage examples for any cmdlet	Get-Help Unlock-ADAccount -Examples
-Tab Key
-	Auto-complete cmdlets and -Parameters	Type Get-ADUser -Id + press Tab
+**Command				Purpose																		Example**
+Get-Command    		Search for commands using * wildcards											Get-Command *ADAccount*
+	
+Get-Help			View real usage examples for any cmdlet  										Get-Help Unlock-ADAccount -Examples
+				
+Tab Key				Auto-complete cmdlets and -Parameters											Type Get-ADUser -Id + press Tab
+	
 
 
-2. User Account Triage & Lifecycle (L1/L2 Support)
+**2. User Account Triage & Lifecycle (L1/L2 Support)**
 
 
-Task	Command
-View basic user info
-	Get-ADUser -Identity sjenkins
-Check account status (enabled, locked, password)
-	Get-ADUser -Identity sjenkins -Properties Enabled, LockedOut, PasswordLastSet, LastBadPasswordAttempt
-List all users in a specific OU
-	Get-ADUser -Filter * -SearchBase "OU=HR,OU=Corp,DC=lab,DC=local" | Select-Object Name, SamAccountName, Enabled
-Find all locked-out accounts
-	Search-ADAccount -LockedOut | Select-Object Name, SamAccountName, LockedOut
-Find all disabled accounts
-	Search-ADAccount -AccountDisabled | Select-Object Name, SamAccountName
-Unlock a locked user account
-	Unlock-ADAccount -Identity sjenkins
-Enable a disabled user account
-	Enable-ADAccount -Identity sjenkins
-Disable a user account (offboarding/incident)
-	Disable-ADAccount -Identity sjenkins
-Force user to change password at next logon
-	Set-ADUser -Identity sjenkins -ChangePasswordAtLogon $true
+**Task																								Command**
+View basic user info  																				Get-ADUser -Identity sjenkins
+
+Check account status (enabled, locked, password)													Get-ADUser -Identity sjenkins -Properties Enabled, LockedOut, PasswordLastSet, LastBadPasswordAttempt
+	
+List all users in a specific OU																		Get-ADUser -Filter * -SearchBase "OU=HR,OU=Corp,DC=lab,DC=local" | Select-Object Name, SamAccountName, Enabled
+	
+Find all locked-out accounts																		Search-ADAccount -LockedOut | Select-Object Name, SamAccountName, LockedOut
+	
+Find all disabled accounts																			Search-ADAccount -AccountDisabled | Select-Object Name, SamAccountName
+	
+Unlock a locked user account																		Unlock-ADAccount -Identity sjenkins														
+	
+Enable a disabled user account																		Enable-ADAccount -Identity sjenkins
+	
+Disable a user account (offboarding/incident)														Disable-ADAccount -Identity sjenkins
+	
+Force user to change password at next logon															Set-ADUser -Identity sjenkins -ChangePasswordAtLogon $true
+	
 
 
-3. Security Groups & RBAC Auditing
+**3. Security Groups & RBAC Auditing**
 
 
 Task	Command
